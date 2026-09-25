@@ -1,0 +1,67 @@
+/* ===== 主色：改成你想要的蓝色系 ===== */
+:root {
+    --primary: 205 85% 50%;            /* 影响链接、进度条、代码块高亮等 */
+    --ring: 225 95% 35%;
+    --badge-primary: 205 85% 50%;
+  
+    /* 按钮渐变 */
+    --gradient-shoka-button-start: #1990eb;
+    --gradient-shoka-button-end: #1afff7;
+    --gradient-shoka-button: linear-gradient(
+      to right,
+      var(--gradient-shoka-button-start) 0%,
+      var(--gradient-shoka-button-end) 100%
+    );
+  
+    /* 按钮阴影，改成主色同系 */
+    --color-pink: #4facfe;
+    --color-pink-a3: rgba(79, 172, 254, 0.3);
+
+    /* --p3-primary: 210 100% 50%;    /* 明亮的主蓝色 #007fff*/
+    /* --p3-dark: 215 60% 15%;        /* 深蓝，用于背景或暗部 */
+    /* --p3-accent: 180 100% 50%;     /* 青色点缀，对应游戏中的特殊元素 */
+    /* --p3-light: 200 50% 85%;       /* 浅蓝，用于高光或辅助文字 */
+    
+    /* hsl(178, 100%, 55%) */
+    /* hsl(206, 84%, 51%) */
+    /* hsl(227, 97%, 36%) */
+    /* hsl(240, 100%, 33%) */
+
+}
+
+/* 跳转加载条颜色（覆盖 Layout.astro 里的 color="#e9536a"） */
+:root .astro-loading-indicator {
+    background: hsl(var(--primary)) !important;
+    /* 想改高度也可以一起改 */
+    height: 5px !important;
+}
+
+.dark {
+    --primary: 210 90% 65%;
+    --ring: 210 90% 65%;
+    --badge-primary: 210 90% 65%;
+    --gradient-shoka-button-start: #4facfecc;
+    --gradient-shoka-button-end: #00f2fecc;
+    --color-pink: #7cc0ff;
+}
+
+/* ===== 正文超链接：如果只想改链接色而不动其他 primary 元素 ===== */
+.prose a {
+    color: hsl(205,85%,50%);
+}
+.prose a:hover {
+    color: hsl(220, 100%, 35%);
+}
+.prose a:focus {
+    color: hsl(206,84%,51%);
+}
+
+.dark .prose a {
+    color: hsl(205,85%,50%);
+}
+.dark .prose a:hover {
+    color: hsl(205, 100%, 70%);
+}
+.dark .prose a:focus {
+    color: hsl(206,84%,51%);
+}
